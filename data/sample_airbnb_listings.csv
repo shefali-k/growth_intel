@@ -1,0 +1,6 @@
+id,name,host_id,host_name,neighbourhood_group,neighbourhood,latitude,longitude,room_type,price,minimum_nights,number_of_reviews,last_review,reviews_per_month,calculated_host_listings_count,availability_365,amenities,description
+1001,Cozy Beachside Homestay,501,Ana,North Goa,Candolim,15.518,73.764,Entire home/apt,75,2,34,2025-07-20,2.1,1,210,"[""Wifi"", ""Kitchen"", ""Air conditioning"", ""Pool""]","Beachside apartment with pool and strong wifi, perfect for remote work."
+1002,Hilltop Studio with View,502,Rahul,North Goa,Assagao,15.608,73.755,Private room,42,1,12,2025-06-10,0.9,2,150,"[""Wifi"", ""Kitchen"", ""Free parking""]","Sunny studio near cafes, good for weekend getaways."
+1003,Riverside Villa Retreat,503,Maria,South Goa,Colva,15.281,73.922,Entire home/apt,120,3,58,2025-07-30,3.3,1,320,"[""Wifi"", ""Kitchen"", ""Pool"", ""Garden"", ""Washer""]","Spacious villa by the river, family friendly, garden & pool."
+1004,Budget Room Near Market,504,Imran,South Goa,Margao,15.299,73.958,Private room,18,1,6,2025-05-05,0.4,4,90,"[""Kitchen""]",Simple and affordable room close to the market.
+1005,Luxury Penthouse Infinity Pool,505,Sofia,North Goa,Calangute,15.543,73.755,Entire home/apt,220,2,85,2025-08-01,4.5,3,280,"[""Wifi"", ""Pool"", ""Air conditioning"", ""Gym"", ""Kitchen""]",High-end penthouse with infinity pool and gym; ideal for premium stays.
